@@ -2,7 +2,7 @@
 
 The same Linux web node built twice, once with Puppet and once with Salt, from one desired-state file. A third container checks both from the outside: idempotency, HTTP API behavior, a default-deny firewall, parity between the tools, and drift repair. 26 converge checks run in Docker, plus 6 rspec-puppet examples.
 
-[Pages](https://gerardrecinto.github.io/config-mgmt-lab/) | [Recorded test output](docs/TEST_OUTPUT.txt)
+[Pages](https://gerardrecinto.github.io/config-mgmt/) | [Recorded test output](docs/TEST_OUTPUT.txt)
 
 ## Run it
 
